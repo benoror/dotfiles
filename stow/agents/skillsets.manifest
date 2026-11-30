@@ -4,6 +4,7 @@
 # Format: <name> <type> <source> <subpath> <prefix> <enabled> <registry_tag> [include]
 #
 # type:         upstream = shallow sparse clone of <source> into ~/.cache/skillsets/<name>
+#               (/home/box/skillsets/<name> on the Grok Bot box; SKILLSETS_CACHE overrides)
 #               local    = skills kept in this repo (<subpath> is relative to the repo root);
 #                          drift check skips them
 # source:       git URL for upstream, origin note for local (docs only)

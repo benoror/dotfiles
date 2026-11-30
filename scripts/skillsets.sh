@@ -14,7 +14,11 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd -P)"
 MANIFEST="${SKILLSETS_MANIFEST:-$ROOT/stow/agents/skillsets.manifest}"
 REGISTRY="${SKILLSETS_REGISTRY:-$ROOT/stow/agents/REGISTRY.md}"
-CACHE="${SKILLSETS_CACHE:-$HOME/.cache/skillsets}"
+# Default: /home/box/skillsets when it exists (Grok Bot box, where ~/.cache is
+# wiped on refresh), else ~/.cache/skillsets. SKILLSETS_CACHE overrides both.
+if [[ -n "${SKILLSETS_CACHE:-}" ]]; then CACHE="$SKILLSETS_CACHE"
+elif [[ -d /home/box/skillsets ]]; then CACHE=/home/box/skillsets
+else CACHE="$HOME/.cache/skillsets"; fi
 AGENTS_DIR="$HOME/.agents/skills"
 CURSOR_DIR="$HOME/.cursor/skills"
 TARGETS="${SKILLSETS_TARGETS:-$AGENTS_DIR $HOME/.claude/skills $CURSOR_DIR}"

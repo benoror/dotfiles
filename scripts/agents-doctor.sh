@@ -13,6 +13,10 @@ if [[ -z "$ROOT" ]]; then
   if [[ -n "$src" && -f "$src" ]]; then ROOT="$(cd "$(dirname "$src")/.." && pwd)"; else ROOT="$HOME/dotfiles"; fi
 fi
 SKILLS="$ROOT/stow/agents/.agents/skills"
+# Same default as scripts/skillsets.sh (this script may be piped over SSH, so it can't source it)
+if [[ -n "${SKILLSETS_CACHE:-}" ]]; then CACHE="$SKILLSETS_CACHE"
+elif [[ -d /home/box/skillsets ]]; then CACHE=/home/box/skillsets
+else CACHE="$HOME/.cache/skillsets"; fi
 host="$(hostname -s 2>/dev/null || hostname)"
 bad=0; missing_all=""; dangling_all=""
 note() { printf '%-9s %s\n' "$1" "$2"; }
@@ -41,7 +45,7 @@ for t in "$HOME/.agents/skills" "$HOME/.claude/skills" "$HOME/.cursor/skills"; d
   for l in "$t"/*; do
     n="$(basename "$l")"
     [[ -L "$l" && ! -e "$l" ]] && { dang="$dang $n"; continue; }
-    [[ -L "$l" ]] && case "$(readlink "$l")" in */stow/agents/*|*/.cache/skillsets/*) continue ;; esac
+    [[ -L "$l" ]] && case "$(readlink "$l")" in */stow/agents/*|"$CACHE"/*) continue ;; esac
     printf '%s\n' "$repo_skills" | grep -qxF "$n" || extra="$extra $n"
   done
   note TARGET "$t: $(ls -1 "$t" | wc -l | tr -d ' ') entries, missing:${miss:- none}, dangling:${dang:- none}"
