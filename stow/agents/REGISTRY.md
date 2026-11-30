@@ -247,7 +247,7 @@ Example feature map: [poteto/verification-skill-example](https://github.com/pote
 
 ## Upstream skill sets ([skillsets.manifest](skillsets.manifest))
 
-Upstream sets are shallow sparse clones in `~/.cache/skillsets/<set>/`. Local sets are the hub skills in this package. `make agents-skillsets` links them into `~/.agents/skills` (upstream only; Stow owns local skills there) and `~/.claude/skills` (both). Nothing upstream is copied into this repo.
+Upstream sets are shallow sparse clones in `~/.cache/skillsets/<set>/` (`/home/box/skillsets/<set>/` on the Grok Bot box, where `~/.cache` does not survive a refresh; `SKILLSETS_CACHE` overrides). Local sets are the hub skills in this package. `make agents-skillsets` links them into `~/.agents/skills` (upstream only; Stow owns local skills there) and `~/.claude/skills` (both). Nothing upstream is copied into this repo.
 
 | Set | Type | Source | Link names | Notes |
 | --- | --- | --- | --- | --- |
