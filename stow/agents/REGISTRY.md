@@ -91,6 +91,7 @@ Local skills: `stow/agents/.agents/skills/` → stowed to `~/.agents/skills/`. m
 | five-step-review | Graduated (vault cheatsheet) | Independent review on a different model. Removed or moved complexity? **Ours.** Published. |
 | ddd | Own (patterns from a production bounded-context migration, structure only) | Domain-driven design checklist. Place new code, map contexts, audit boundaries. Holds `references/layout.md` and `references/checks.md`. **Ours.** Published. |
 | tool-efficiency | Own (adapted from a public thread by Michael Fenech) | Pick the lightest tool route, keep cheat sheets, look before writes, log failures. **Ours.** |
+| agent-browser | Own thin pointer (tool: [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)) | Discover agent-browser for coding-agent UI checks. Points to `agent-browser skills get core` for version-matched docs. **Ours.** |
 | reddit | [ReScienceLab/opc-skills](https://github.com/ReScienceLab/opc-skills) (upstream link) | Read public Reddit posts, comments, subreddits and users. |
 | twitter | [ReScienceLab/opc-skills](https://github.com/ReScienceLab/opc-skills) (upstream link) | Read public X data through twitterapi.io. Needs `TWITTERAPI_API_KEY`. |
 | domain-hunter | [ReScienceLab/opc-skills](https://github.com/ReScienceLab/opc-skills) (upstream link) | Find available domains, compare registrar prices, find promo codes. |
