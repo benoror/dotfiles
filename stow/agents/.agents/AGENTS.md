@@ -33,6 +33,7 @@ Discovery and precedence: `@RESOLVER.md`.
 - Ask before production, infra, destructive data, or irreversible git actions.
 - Load only the docs and skills you need. Prefer progressive disclosure over large dumps.
 - When the task is ambiguous or large, plan first and confirm the approach.
+- On non-trivial changes, track unprompted taste and design decisions with alternatives considered, and list them at the end.
 
 ## Workflows (lean)
 
