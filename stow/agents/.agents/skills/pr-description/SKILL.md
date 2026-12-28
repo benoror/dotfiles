@@ -14,9 +14,10 @@ Graduated from Trivelta PAM v2; keep this skill generic across backend/frontend/
 
 1. Gather branch context: current branch, recent commits, changed files, and diff from the branch base (`main`/`origin/main` unless the user specifies otherwise).
 2. Separate implementation details from user/API behavior. Keep notes skimmable for reviewers who need a quick implementation read.
-3. Identify contract changes: routes, methods, params, response shape, status/error codes, auth, pagination/filter/sort, OpenAPI/docs, CLI flags, or E2E cases.
-4. Include frontend/client notes only when contracts or consumer-facing behavior changed.
-5. Keep wording concise. Prefer bullets, concrete file/module names, and outcomes over a file-by-file changelog.
+3. Capture any non-obvious taste or design decisions made during implementation that were not specified in the prompt or spec, along with the alternatives considered.
+4. Identify contract changes: routes, methods, params, response shape, status/error codes, auth, pagination/filter/sort, OpenAPI/docs, CLI flags, or E2E cases.
+5. Include frontend/client notes only when contracts or consumer-facing behavior changed.
+6. Keep wording concise. Prefer bullets, concrete file/module names, and outcomes over a file-by-file changelog.
 
 ## Output Template
 
@@ -29,6 +30,10 @@ Graduated from Trivelta PAM v2; keep this skill generic across backend/frontend/
 - <Architecture/flow detail reviewers should know>
 - <Data/schema/service behavior worth calling out>
 
+## Design Decisions & Alternatives
+- <Only include when non-obvious taste/design choices were not nailed down in the spec or prompt>
+- <Decision made — alternatives considered and why they were not chosen>
+
 ## API Contract / Frontend Notes
 - <Only include when contracts or client-facing behavior changed>
 - <Call out endpoint/method/params/response/auth/errors/pagination changes>
@@ -38,7 +43,7 @@ Graduated from Trivelta PAM v2; keep this skill generic across backend/frontend/
 - <Known gaps or commands not run, if any>
 ```
 
-Omit `API Contract / Frontend Notes` when there are no API or client-facing contract changes.
+Omit `Design Decisions & Alternatives` when the spec or prompt already settled all design choices. Omit `API Contract / Frontend Notes` when there are no API or client-facing contract changes.
 
 ## Style
 
