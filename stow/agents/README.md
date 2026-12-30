@@ -130,7 +130,6 @@ Vendored under `.agents/skills/` (universal agent path). After restow they appea
 | Graduated (vault cheatsheet) | five-step + five-step-{understand,question,delete,simplify,accelerate,automate,review} |
 | Own | ddd (bounded contexts, layers, naming; structure distilled from production work) |
 | [github/gh-stack](https://www.skills.sh/github/gh-stack/gh-stack) | gh-stack (stacked PRs; also `gh extension install github/gh-stack`) |
-| [DietrichGebert/ponytail](https://www.skills.sh/dietrichgebert/ponytail/ponytail) | ponytail pack (YAGNI / lazy senior-dev) |
 | [steveruizok gist](https://gist.github.com/steveruizok/83ae5c53f2784ebf8f5fe0a3fb94480f) | product-description (outside-in behavior spec) |
 | [humanlayer/skills](https://www.skills.sh/humanlayer/skills/show-me) | show-me (diagrams and focused HTML) |
 | [warpdotdev/common-skills](https://github.com/warpdotdev/common-skills/tree/main/.agents/skills/skill-doctor) | skill-doctor (based on / forked from Warp's skill-doctor; local multi-harness grader) |

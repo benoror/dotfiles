@@ -77,7 +77,6 @@ Local skills: `stow/agents/.agents/skills/` → stowed to `~/.agents/skills/`. m
 | prototype | [mattpocock/skills](https://github.com/mattpocock/skills) (upstream link) | Build throwaway code to answer a design question. |
 | research | [mattpocock/skills](https://github.com/mattpocock/skills) (upstream link) | Research a question from primary sources and write notes. |
 | wayfinder | [mattpocock/skills](https://github.com/mattpocock/skills) (upstream link) | Map large work as decision tickets on the tracker. |
-| resolving-merge-conflicts | mattpocock/skills (removed upstream; hub copy kept) | Resolve an in-progress merge or rebase. |
 | find-skills | [vercel-labs/skills](https://www.skills.sh/vercel-labs/skills/find-skills) | Discover and install skills from skills.sh. |
 | skill-creator | [anthropics/skills](https://www.skills.sh/anthropics/skills/skill-creator) | Author, edit, and measure agent skills. |
 | pr-description | Graduated (Trivelta) | Draft a concise PR body from branch context. **Ours.** Published on skills.sh via root `skills/`. |
@@ -96,12 +95,6 @@ Local skills: `stow/agents/.agents/skills/` → stowed to `~/.agents/skills/`. m
 | twitter | [ReScienceLab/opc-skills](https://github.com/ReScienceLab/opc-skills) (upstream link) | Read public X data through twitterapi.io. Needs `TWITTERAPI_API_KEY`. |
 | domain-hunter | [ReScienceLab/opc-skills](https://github.com/ReScienceLab/opc-skills) (upstream link) | Find available domains, compare registrar prices, find promo codes. |
 | gh-stack | [github/gh-stack](https://www.skills.sh/github/gh-stack/gh-stack) | Manage stacked PRs with `gh stack`. Needs `gh extension install github/gh-stack`. Hub patch: compose with `pr-description` after submit. Re-apply the patch if you reinstall the skill. |
-| ponytail | [DietrichGebert/ponytail](https://www.skills.sh/dietrichgebert/ponytail/ponytail) | Force the smallest solution that works (YAGNI). |
-| ponytail-audit | [DietrichGebert/ponytail](https://www.skills.sh/dietrichgebert/ponytail/ponytail-audit) | Audit the whole repo for over-engineering. |
-| ponytail-debt | [DietrichGebert/ponytail](https://www.skills.sh/dietrichgebert/ponytail/ponytail-debt) | List `ponytail:` comments as a debt ledger. |
-| ponytail-gain | [DietrichGebert/ponytail](https://www.skills.sh/dietrichgebert/ponytail/ponytail-gain) | Show ponytail's measured impact scoreboard. |
-| ponytail-help | [DietrichGebert/ponytail](https://www.skills.sh/dietrichgebert/ponytail/ponytail-help) | Show a one-shot reference for ponytail modes and commands. |
-| ponytail-review | [DietrichGebert/ponytail](https://www.skills.sh/dietrichgebert/ponytail/ponytail-review) | Review a diff only for over-engineering. |
 | product-description | [steveruizok gist](https://gist.github.com/steveruizok/83ae5c53f2784ebf8f5fe0a3fb94480f) | Write an outside-in product behavior spec. Hub copy only: `npx skills` cannot clone the gist, so this tree is the installable source (`install.sh` keeps `SKILL.md` beside `references/`). Not owned. Do not publish on skills.sh. |
 | show-me | [humanlayer/skills](https://www.skills.sh/humanlayer/skills/show-me) | Draw diagrams and focused HTML to explain the current topic. |
 | skill-doctor | [Warp skill-doctor](https://github.com/warpdotdev/common-skills/tree/main/.agents/skills/skill-doctor) · [skills.sh](https://www.skills.sh/warpdotdev/common-skills/skill-doctor) | Based on / forked from Warp's skill-doctor (warpdotdev/common-skills). Grades local conversations; no upload. Hub plugins: Cursor + Grok Bot. Pin: [ORIGIN.md](.agents/skills/skill-doctor/ORIGIN.md). Surfaces: [sot-surfaces.md](.agents/skills/skill-doctor/references/sot-surfaces.md). Published via root `skills/`. |
@@ -123,7 +116,7 @@ Repo-root [`skills/`](../../skills/) is the [skills.sh](https://www.skills.sh/do
 | `ddd` | `ddd` | Architecture |
 | `skill-doctor` | `skill-doctor` | Agent grading |
 
-Do **not** symlink mattpocock, ponytail, anthropics `skill-creator`, vercel-labs `find-skills`, humanlayer `show-me`, unmodified github `gh-stack`, or the steveruizok gist `product-description` hub copy. Those stay in the Stow hub only.
+Do **not** symlink mattpocock, anthropics `skill-creator`, vercel-labs `find-skills`, humanlayer `show-me`, unmodified github `gh-stack`, or the steveruizok gist `product-description` hub copy. Those stay in the Stow hub only.
 
 ### Indexing (not a GitHub crawl)
 
@@ -254,9 +247,9 @@ Upstream sets are shallow sparse clones in `~/.cache/skillsets/<set>/` (`/home/b
 | --- | --- | --- | --- | --- |
 | pstack | upstream | [github.com/cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack) `pstack/skills` | `pstack-<name>` | All skills. |
 | mattpocock | upstream | [github.com/mattpocock/skills](https://github.com/mattpocock/skills) `skills` | `<name>` (no prefix) | Canonical. The 18 skills listed in the manifest. |
-| ponytail, find-skills, gh-stack, skill-creator, show-me, skill-doctor, product-description | local | hand copies (see Hub skills) | `<name>` | Drift check skips them. |
 | opc-skills | upstream | [github.com/ReScienceLab/opc-skills](https://github.com/ReScienceLab/opc-skills) `skills` | `<name>` (no prefix) | reddit, twitter, domain-hunter only. |
-| own | local | this repo | `<name>` | pr-description, resolving-merge-conflicts (removed upstream, kept here), five-step and its seven `five-step-*` steps, ddd, tool-efficiency. |
+| find-skills, gh-stack, skill-creator, show-me, skill-doctor, product-description | local | hand copies (see Hub skills) | `<name>` | Drift check skips them. |
+| own | local | this repo | `<name>` | pr-description, five-step and its seven `five-step-*` steps, ddd, tool-efficiency. |
 
 Naming: mattpocock is canonical, so its links keep the plain names and existing `/tdd`, `/grill-me` and friends keep working, including vault and repo fan-out. pstack stays prefixed, so its `tdd` is `pstack-tdd` and never clashes.
 

@@ -25,7 +25,6 @@ Link only skills this repo owns or forks. Do **not** link pure upstream vendors
 or hub-only copies:
 
 - mattpocock pack
-- ponytail pack
 - anthropics `skill-creator`
 - vercel-labs `find-skills`
 - humanlayer `show-me`

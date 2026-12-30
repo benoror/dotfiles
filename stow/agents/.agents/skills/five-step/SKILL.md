@@ -76,7 +76,6 @@ Read [references/principles.md](references/principles.md) once per run. In short
 
 Use these when installed. None is required.
 
-- `ponytail-review` reviews a diff for over-engineering. Good after step 2.
 - `improve-codebase-architecture` (mattpocock) finds deepening refactors. Overlaps step 3.
 - pstack principle skills `subtract-before-you-add`, `migrate-callers-then-delete-legacy-apis`, `minimize-reader-load`, `sequence-verifiable-units`, and `build-the-lever` are single-principle versions of steps 2 to 5.
 

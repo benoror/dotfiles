@@ -32,11 +32,10 @@ mattpocock	upstream	https://github.com/mattpocock/skills	skills	-	1	mattpocock/s
 opc-skills	upstream	https://github.com/ReScienceLab/opc-skills	skills	-	1	ReScienceLab/opc-skills	reddit twitter domain-hunter
 
 # Local copies (hand copied or own). Drift check skips these.
-ponytail	local	DietrichGebert/ponytail	stow/agents/.agents/skills	-	1	-	ponytail ponytail-audit ponytail-debt ponytail-gain ponytail-help ponytail-review
 find-skills	local	vercel-labs/skills	stow/agents/.agents/skills	-	1	-	find-skills
 gh-stack	local	github/gh-stack	stow/agents/.agents/skills	-	1	-	gh-stack
 skill-creator	local	anthropics/skills	stow/agents/.agents/skills	-	1	-	skill-creator
 show-me	local	humanlayer/skills	stow/agents/.agents/skills	-	1	-	show-me
 skill-doctor	local	warpdotdev/common-skills	stow/agents/.agents/skills	-	1	-	skill-doctor
 product-description	local	steveruizok gist	stow/agents/.agents/skills	-	1	-	product-description
-own	local	this repo	stow/agents/.agents/skills	-	1	-	pr-description resolving-merge-conflicts five-step five-step-understand five-step-question five-step-delete five-step-simplify five-step-accelerate five-step-automate five-step-review ddd tool-efficiency agent-browser
+own	local	this repo	stow/agents/.agents/skills	-	1	-	pr-description five-step five-step-understand five-step-question five-step-delete five-step-simplify five-step-accelerate five-step-automate five-step-review ddd tool-efficiency agent-browser
